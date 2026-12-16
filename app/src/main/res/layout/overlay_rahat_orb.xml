@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="2dp">
+
+    <com.rahatai.plus.GlowingOrbView
+        android:id="@+id/orbView"
+        android:layout_width="82dp"
+        android:layout_height="82dp" />
+
+    <TextView
+        android:id="@+id/tvOrbStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_ios_pill"
+        android:maxWidth="245dp"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="9dp"
+        android:text="Say HEY AI"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+</LinearLayout>

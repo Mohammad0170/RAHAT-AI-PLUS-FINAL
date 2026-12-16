@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rahat AI+</string>
+    <string name="accessibility_desc">Allows Rahat AI+ to perform all-in-one hands-free control: Play Store download &amp; open, app uninstall, alarms &amp; timers, WhatsApp calls/messages, offline SMS, Wi-Fi/Data/Brightness toggles, voice PIN unlock, and A-to-Z screen automation.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ios_bg">#000000</color>
+    <color name="ios_surface">#1C1C1E</color>
+    <color name="ios_surface_elevated">#2C2C2E</color>
+    <color name="ios_separator">#38383A</color>
+    <color name="ios_blue">#0A84FF</color>
+    <color name="ios_cyan">#5AC8FA</color>
+    <color name="ios_indigo">#5E5CE6</color>
+    <color name="ios_pink">#FF375F</color>
+    <color name="ios_green">#30D158</color>
+    <color name="ios_orange">#FF9F0A</color>
+    <color name="ios_text_primary">#FFFFFF</color>
+    <color name="ios_text_secondary">#98989F</color>
+</resources>
